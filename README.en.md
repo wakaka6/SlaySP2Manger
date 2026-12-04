@@ -18,6 +18,11 @@ Built with Rust + Tauri + React — Fast, Secure, and Fully Automated.
 
 </div>
 
+> [!WARNING]
+> **Slay the Spire 2 now has Steam Workshop.** We recommend using the [Steam Workshop](https://steamcommunity.com/app/2868840/workshop/) to get and manage mods.
+>
+> **This project has stopped receiving updates.**
+
 ---
 
 ## 🖥️ Demo

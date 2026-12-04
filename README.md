@@ -18,6 +18,11 @@
 
 </div>
 
+> [!WARNING]
+> **《杀戮尖塔 2》现已支持 Steam 创意工坊。** 我们建议使用 [Steam 创意工坊](https://steamcommunity.com/app/2868840/workshop/) 获取和管理模组。
+>
+> **本项目已停止更新。**
+
 ---
 
 ## 🖥️ 演示
